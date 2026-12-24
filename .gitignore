@@ -1,0 +1,16 @@
+# This repository contains documentation and illustrations only.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/LICENSE.md
+!/docs/
+/docs/*
+!/docs/*.md
+!/.github/
+/.github/*
+!/.github/SECURITY.md
+!/.github/readme/
+/.github/readme/*
+!/.github/readme/*.webp
+!/.github/readme/*.svg
