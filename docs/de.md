@@ -23,7 +23,7 @@ Bewahre Sicherungen getrennt vom Programm auf. Sichere Notizen und Profil vor de
 
 Unter **Einstellungen → Allgemein → Updates** stehen drei Möglichkeiten zur Wahl.
 
-- **Benachrichtigen** ist voreingestellt. Ab dem ersten Start fragt NBNote bei GitHub die neueste Version ab. Erst ein Klick lädt das Update herunter, prüft es und startet die Installation mit Neustart.
+- **Benachrichtigen** ist voreingestellt. Ab dem ersten Start fragt NBNote bei GitHub die neueste Version ab. Beim ersten Mal weist eine kurze Meldung in der Statuszeile darauf hin. Erst ein Klick lädt das Update herunter, prüft es und startet die Installation mit Neustart.
 - **Nur manuell** unterbindet automatische Anfragen. Die Suche bleibt unter **Hilfe → Nach Updates suchen** erreichbar.
 - **Beim Start automatisch installieren** lädt und installiert geprüfte Updates beim Programmstart. Bei laufender Arbeit lässt sich das Update später von Hand starten.
 

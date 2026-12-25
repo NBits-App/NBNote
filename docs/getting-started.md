@@ -23,7 +23,7 @@ Keep backups outside the application folder. Back up your notes and profile befo
 
 Choose a mode under **Settings → General → Updates**.
 
-- **Notify** is the default. NBNote checks GitHub at startup, including the first launch. Clicking the update arrow downloads and verifies the package, then starts installation with a restart.
+- **Notify** is the default. NBNote checks GitHub at startup, including the first launch. A short message in the status bar says so the first time. Clicking the update arrow downloads and verifies the package, then starts installation with a restart.
 - **Manual only** prevents automatic requests. Use **Help → Check for updates** to check on demand.
 - **Install automatically at startup** downloads and installs verified updates at launch. If work is already in progress, the update can be started manually later.
 
