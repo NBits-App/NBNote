@@ -8,12 +8,12 @@ A note app for Windows and Linux.<br>
 ## Download
 
 <p align="center">
-<a href="https://github.com/NBits-App/NBNote/releases"><img src=".github/readme/download-windows.svg" alt="Download for Windows" height="56"></a>
+<a href="https://github.com/NBits-App/NBNote/releases/download/v0.1.0/NBNote-Windows-x64-Setup.exe"><img src=".github/readme/download-windows.svg" alt="Download for Windows" height="56"></a>
 &nbsp;
-<a href="https://github.com/NBits-App/NBNote/releases"><img src=".github/readme/download-linux.svg" alt="Download for Linux" height="56"></a>
+<a href="https://github.com/NBits-App/NBNote/releases/download/v0.1.0/NBNote-Linux-x64.AppImage"><img src=".github/readme/download-linux.svg" alt="Download for Linux" height="56"></a>
 </p>
 
-<p align="center"><b>Beta 0.1.0.</b> The downloads are not available yet. They will appear under <a href="https://github.com/NBits-App/NBNote/releases">Releases</a>.<br>
+<p align="center"><b>Beta 0.1.0.</b> <a href="https://github.com/NBits-App/NBNote/releases/download/v0.1.0/NBNote-Windows-x64-Portable.exe">Windows Portable</a> (manual updates) · Checksums and release notes under <a href="https://github.com/NBits-App/NBNote/releases">Releases</a>.<br>
 Windows 11, 64-bit, installer (.exe) · Linux, 64-bit (x86-64), AppImage<br>
 iPad, Mac and Android: coming later.</p>
 
