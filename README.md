@@ -104,7 +104,7 @@ Drafts, preferences and technical diagnostics stay in the local profile. NBNote 
 
 Find packages and checksums under [Releases](https://github.com/NBits-App/NBNote/releases) and the changes in each version in the [changelog](CHANGELOG.md). There is no public package yet. GitHub’s automatic archives contain this documentation and its images only.
 
-For help, contact [info@nbits.app](mailto:info@nbits.app). Include your platform, version and steps to reproduce the problem. Keep personal notes and access codes private. See [security reporting](.github/SECURITY.md).
+Found a problem or have an idea? [Open an issue](https://github.com/NBits-App/NBNote/issues/new/choose). Issues are public, so keep personal notes and access codes out of them. For private questions, write to [info@nbits.app](mailto:info@nbits.app). Report security problems [privately](.github/SECURITY.md).
 
 ## Rights
 

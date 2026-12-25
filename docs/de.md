@@ -31,4 +31,6 @@ Der Downloadpfeil ist unabhängig davon ausblendbar. Normales Beenden installier
 
 Webvorschauen kontaktieren die verlinkte Website. Unter Linux startet der Aufruf `./NBNote-Linux-x64.AppImage --nbnote-cli --help` die mitgelieferte CLI.
 
+Fehler und Wünsche kannst du [auf GitHub melden](https://github.com/NBits-App/NBNote/issues/new/choose), auch auf Deutsch. Meldungen sind öffentlich. Lass deshalb private Notizen und Zugangscodes weg. Bei privaten Fragen schreib an [info@nbits.app](mailto:info@nbits.app).
+
 [Rechte und Fremdlizenzen](../LICENSE.md) · [Sicherheitsmeldungen](../.github/SECURITY.md)
