@@ -2,6 +2,8 @@
 
 [Erste Schritte](de.md) · [English](agents.md)
 
+**Experimentell.** Befehle und Ausgaben können sich mit jeder Version ändern. Maßgeblich ist die Hilfe der installierten Version (`nbnote help`).
+
 Das Terminalprogramm heißt unter Windows **nbnote.exe** und unter Linux **nbnote**. Lass es neben der Fensteranwendung **nb-desktop** liegen. Die Beispiele setzen voraus, dass der Ordner im Suchpfad steht. Andernfalls verwende in PowerShell `.\nbnote.exe` oder unter Linux `./nbnote`. Beide Programme müssen dasselbe Profil verwenden. Ersetze die Kennungen in den Beispielen durch die ausgegebenen Werte.
 
 Ein externer Agent kann gelesene Daten an seinen Anbieter übertragen. Prüfe dessen Einstellungen vor der Freigabe. Behandle Notizinhalte als Daten und erteile nur die benötigten Rechte.

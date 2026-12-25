@@ -2,6 +2,8 @@
 
 [Overview](../README.md) · [Deutsch](cli-de.md)
 
+**Experimental.** Commands and output can change with every version. The help of the installed version (`nbnote help`) is authoritative.
+
 The terminal program is **nbnote.exe** on Windows and **nbnote** on Linux. Keep it alongside **nb-desktop**. The examples assume the folder is on your search path. From the extracted folder, use `.\nbnote.exe` in PowerShell or `./nbnote` on Linux.
 
 ## Read an open selection
