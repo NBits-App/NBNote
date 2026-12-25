@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg"><img src=".github/readme/hero-light.svg" alt="NBNote: one canvas for everything. Beside it, a hand-drawn robot arm." width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg"><img src=".github/readme/hero-light.svg" alt="NBNote: one canvas for everything. Beside it, handwritten notes for a weekend trip: a packing list, mountains with a tent and a small dog." width="100%"></picture></p>
 
 <p align="center">
 A note app for Windows and Linux.<br>
@@ -20,6 +20,12 @@ iPad, Mac and Android: coming later.</p>
 > [!NOTE]
 > NBNote is still in development. Keep backups in different places.
 
+## As flexible as your thoughts.
+
+A canvas for inspiration and notes.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/ideas-dark.webp"><img src=".github/readme/ideas-light.webp" alt="AI-generated images of a cabin, a slide, a wood joint, a satellite dish and a bridge with handwritten notes" width="84%"></picture></p>
+
 ## Think beyond the page.
 
 PDF support built in.
@@ -34,13 +40,7 @@ Text, pictures and diagrams in one place.
 
 ## All of this fits in one note.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/zoom-dark.svg"><img src=".github/readme/zoom-light.svg" alt="Animation: the view moves from the PDF to the plan, zooms out until the whole canvas with its drawings, calculations and photos is visible, and dives into other places of it." width="100%"></picture></p>
-
-## As flexible as your thoughts.
-
-A canvas for inspiration and notes.
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/ideas-dark.webp"><img src=".github/readme/ideas-light.webp" alt="AI-generated images of a cabin, a slide, a wood joint, a satellite dish and a bridge with handwritten notes" width="84%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/zoom-dark.svg"><img src=".github/readme/zoom-light.svg" alt="Animation: the view moves from the pictures to the PDF and the plan, zooms out until the whole canvas with its drawings, calculations and photos is visible, and dives into other places of it." width="100%"></picture></p>
 
 ## Side projects welcome.
 
