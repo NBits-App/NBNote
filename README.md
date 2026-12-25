@@ -2,8 +2,23 @@
 
 <p align="center">
 A note app for Windows and Linux.<br>
-<a href="#get-nbnote">Get NBNote</a> · <a href="#features">Features</a> · <a href="docs/getting-started.md">Getting started</a> · <a href="docs/de.md">Deutsch</a>
+<a href="#download"><b>Download</b></a> · <a href="#features">Features</a> · <a href="docs/getting-started.md">Getting started</a> · <a href="docs/de.md">Deutsch</a>
 </p>
+
+## Download
+
+<p align="center">
+<a href="https://github.com/NBits-App/NBNote/releases"><img src=".github/readme/download-windows.svg" alt="Download for Windows" height="56"></a>
+&nbsp;
+<a href="https://github.com/NBits-App/NBNote/releases"><img src=".github/readme/download-linux.svg" alt="Download for Linux" height="56"></a>
+</p>
+
+<p align="center"><b>Beta 0.1.0.</b> The downloads are not available yet. They will appear under <a href="https://github.com/NBits-App/NBNote/releases">Releases</a>.<br>
+Windows 11, 64-bit, installer (.exe) · Linux, 64-bit (x86-64), AppImage<br>
+iPad, Mac and Android: coming later.</p>
+
+> [!NOTE]
+> NBNote is still in development. Keep backups in different places.
 
 ## Think beyond the page.
 
@@ -65,20 +80,6 @@ Pressure, tilt and rotation.
 | **Light and dark** | Ink and imported graphics adapt |
 | **Works offline** | No account, files on your computer |
 | **Lightweight and fast** | GPU rendering, Rust native, starts instantly |
-
-## Get NBNote
-
-**Beta 0.1.0.** The downloads are not available yet. They will appear under [Releases](https://github.com/NBits-App/NBNote/releases).
-
-| | | |
-| --- | --- | --- |
-| **Windows** | Windows 11, 64-bit | Installer (.exe) |
-| **Linux** | 64-bit (x86-64) | AppImage |
-
-iPad, Mac and Android: coming later.
-
-> [!NOTE]
-> NBNote is still in development. Keep backups in different places.
 
 ## Your notes are files
 
