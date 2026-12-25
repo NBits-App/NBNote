@@ -10,6 +10,8 @@
 !/.github/
 /.github/*
 !/.github/SECURITY.md
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.yml
 !/.github/readme/
 /.github/readme/*
 !/.github/readme/*.webp

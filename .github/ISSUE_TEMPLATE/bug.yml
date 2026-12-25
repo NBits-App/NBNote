@@ -1,0 +1,62 @@
+name: Report a problem
+description: Something in NBNote does not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting this. English and German are both fine.
+
+        **This report is public.** Please do not attach private notes, access codes or unedited logs. Send security problems [privately](https://github.com/NBits-App/NBNote/blob/main/.github/SECURITY.md).
+
+        If a note is damaged or missing, close NBNote and make a copy of the note before you try anything else.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Also tell us what you expected instead. A screenshot or short recording helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      placeholder: |
+        1. Open a new note
+        2. …
+        3. …
+    validations:
+      required: true
+  - type: dropdown
+    id: data
+    attributes:
+      label: Is a note damaged or missing?
+      options:
+        - 'No'
+        - 'Yes'
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: NBNote version
+      description: You find it under Help → About NBNote.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Linux
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: device
+    attributes:
+      label: Your device
+      description: Only if it could matter, for example the pen or tablet, the graphics card, several displays, or the Linux distribution and desktop.

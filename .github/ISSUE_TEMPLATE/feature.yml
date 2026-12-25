@@ -1,0 +1,27 @@
+name: Suggest a feature
+description: Something you miss in NBNote or would like to work differently.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the idea. English and German are both fine. Please search the [existing suggestions](https://github.com/NBits-App/NBNote/issues?q=is%3Aissue+label%3Aenhancement) first and add a 👍 if yours is already there.
+
+        **This suggestion is public.** Every idea is read, but not every idea can be built.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to do?
+      description: Describe the situation in which you miss something. That helps more than a finished solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could it work?
+      description: Optional. Sketches and examples from other apps are welcome.
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you manage today?
+      description: Optional.

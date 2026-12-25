@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/NBits-App/NBNote/blob/main/.github/SECURITY.md
+    about: Please report it privately by mail, not in a public issue.
+  - name: Private question or help
+    url: https://nbits.app/contact/
+    about: Write to us directly if your question contains anything personal.
